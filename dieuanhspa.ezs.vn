@@ -1,0 +1,65 @@
+Anh Hướng tạo giúp em 1 bản Phần mềm cho KH mới nha:
+1. Tên thương hiệu: Diệu Anh Spa
+2. Tên miền: dieuanhspa.ezs.vn/admin
+3. Địa chỉ: 
+- 11 Ngõ 84 Ngọc Khánh, Ba Đình, Hà Nội
+- 30 Mai Hắc Đế, Hai Bà Trưng, Hà Nội
+4. SĐT: 0966550959
+5. File logo:
+
+
+Tên KH:  Diệu Anh Spa
+Địa chỉ: - 11 Ngõ 84 Ngọc Khánh, Ba Đình, Hà Nội
+         - 30 Mai Hắc Đế, Hai Bà Trưng, Hà Nội
+ĐT: 0966550959
+
+Email: Phương Trinh Beauty / 31/8/1992 / Nữ / beautyphuongtrinh@gmail.com / Phuongtrinh@47NT / 0559870939
+
+Thông tin duyệt APP:
+1- Tên APP thương hiệu: Diệu Anh Spa
+2- Mô tả ngắn về APP: Đến là nhỏ
+3- Màu chủ đạo APP: ảnh đính kèm
+4- Icon truy cập APP:  ảnh đính kèm
+mã màu:
+
+- Tên thương hiệu : Diệu Anh Spa 
+
+- Logo theo file họ gửi và sẽ lấy màu hồng của logo làm màu chủ đạo ạ 
+
+dieuanhspa.ezs.vn / dieuanhspa / Aa1234567@
+
+#f090bc
+
+bundle: dieuanhspa.ezs
+
+
+tk lengoc
+
+
+dieuanhspa,Diệu Anh Spa,trị mụn,trị nám,chăm sóc da,gội đầu,triệt lông
+
+
+6LdPXhEsAAAAADOWXWMTu95SB2N_LsKZ35d09xxF
+
+6LdPXhEsAAAAAF9SbqpMF5hWa6nS3KS8eUrhMNC6
+
+
+https://apps.apple.com/us/app/diệu-anh-spa/id6755466895
+
+https://play.google.com/store/apps/details?id=dieuanhspa.ezs
+
+
+
+var firebaseConfig = firebase.initializeApp({
+  apiKey: "AIzaSyDfayTscUJLThuYXBSpzBhIVgyQZJGYIAA",
+  authDomain: "dieu-anh-spa.firebaseapp.com",
+  databaseURL: "https://dieu-anh-spa-default-rtdb.firebaseio.com",
+  projectId: "dieu-anh-spa",
+  storageBucket: "dieu-anh-spa.firebasestorage.app",
+  messagingSenderId: "466687338404",
+  appId: "1:466687338404:web:998d42d6af4d2ae33a0331",
+  measurementId: "G-WMDYSJFD84"
+});
+
+
+BAJENv047mefUsw4O7t3MPRqH_Uliq7W5MX9jsS2yDIdCXr51YK5W1TDEb3JCLmxJfM5QbmF9MPQ7dkKSoM1hWk
